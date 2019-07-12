@@ -1,4 +1,4 @@
-# Menu
+# Developer Guide
 
 Welcome to the developer guide.<br>
 This is the overview page.<br>
