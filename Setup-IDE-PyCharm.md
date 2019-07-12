@@ -2,6 +2,11 @@
 
 It is advisable to use the IDE PyCharm for development. It has a rich feature set for searching, debugging, managing your git etc.
 
+## Install IDE PyCharm
+As a student you can get PyCharm for free if you apply for it or you can use the free community version.
+[Download PyCharm](https://www.jetbrains.com/pycharm/download/#section=mac)
+and follow the install instructions. 
+
 ## Clone project
 First you have to clone the project to your local machine.
 Preferably you should use SSH for handling authentication.
