@@ -3,5 +3,6 @@
 Welcome to the developer guide.<br>
 This is the overview page.<br>
 From here you can navigate to the following topics:<br>
-[Environment Setup](https://github.com/colorbynumbers/colorbynumbers_desktop/wiki/Environment-Setup)
+1. [Environment Setup](https://github.com/colorbynumbers/colorbynumbers_desktop/wiki/Environment-Setup)<br>
+1. [Setup IDE PyCharm](https://github.com/colorbynumbers/colorbynumbers_desktop/wiki/Setup-IDE-PyCharm)<br>
 
