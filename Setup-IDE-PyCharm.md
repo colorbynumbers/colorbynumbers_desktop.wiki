@@ -11,3 +11,5 @@ or [Gitlab and SSH.](https://docs.gitlab.com/ee/ssh/)
 
 Get the URL of the repository in the ```Code``` section of the repository. Click on ```Clone or download``` and then on the Clipboard-Button to copy the URL to the clipboard.
 ![Screenshot 2019-07-12 15 06 27](https://user-images.githubusercontent.com/18575159/61130943-2dbfe800-a4b8-11e9-86db-c10afa5fef3a.png)
+
+Then navigate with the console of your choice to the directory where you want to clone the repository. Use the command ```git clone <paste URL of git repository here>```. Done. The project is cloned to your local machine.
