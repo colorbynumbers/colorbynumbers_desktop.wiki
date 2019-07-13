@@ -11,7 +11,7 @@ The ```model``` layer contains custom data types, database operations and the bu
 
 ## View
 
-The ```view``` layer contains all the UI components.
+The ```view``` layer contains all the UI related components.
 
 ## Controller
 
