@@ -14,3 +14,4 @@ For usage read the user manual of the Designer: [Qt Designer Manual](https://doc
 
 To convert the .ui-file created in Designer you can use the program ```pyuic5``` that is located in the ```bin``` folder of the Anaconda 3 directory.
 So to convert the ui-file of the project to Python code and write it to a file use the command ```pyuic5 mainwindow.ui -o ui_mainwindow.py```.
+For more info visit: [pyuic5](https://www.riverbankcomputing.com/static/Docs/PyQt5/designer.html#pyuic5)
